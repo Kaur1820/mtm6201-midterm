@@ -1,0 +1,109 @@
+body {
+  font-family: "Poppins", sans-serif;
+  color: #333;
+  background: #fff;
+  margin: 0;
+  line-height: 1.6;
+  font-size: 20px;
+  scroll-behavior: smooth;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+.skip-link {
+  position: absolute;
+  top: -40px;
+  left: 0;
+  background: #4CAF50;
+  color: #fff;
+  padding: 6px 10px;
+  border-radius: 4px;
+}
+.skip-link:focus { top: 0; }
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #E9F7EC;
+  padding: 1rem 2rem;
+}
+nav ul {
+  display: flex;
+  list-style: none;
+  gap: 1rem;
+}
+nav a {
+  text-decoration: none;
+  color: #333;
+  font-weight: 700;
+  transition: color 0.3s;
+}
+nav a:hover, nav a.active { color: #4CAF50; }
+
+.about-hero {
+  display: grid;
+  place-items: center;
+  position: relative;
+  text-align: center;
+}
+.about-hero img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  filter: brightness(70%);
+}
+.hero-text {
+  position: absolute;
+  color: #fff;
+  transition: transform 0.3s, opacity 0.3s;
+}
+.hero-text:hover { transform: scale(1.05); opacity: 0.9; }
+.hero-text h1 { font-size: 2.2rem; }
+.hero-text p { font-size: 1.1rem; }
+
+.about-intro {
+  text-align: center;
+  background: #E9F7EC;
+  padding: 2rem;
+  margin: 2rem auto;
+  max-width: 800px;
+  border-radius: 10px;
+  transition: transform 0.3s;
+}
+.about-intro:hover { transform: translateY(-5px); }
+
+.about-grid {
+  display: grid;
+  gap: 2rem;
+  padding: 1rem 2rem;
+}
+.about-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #f9f9f9;
+  border-radius: 10px;
+  gap: 1rem;
+  transition: transform 0.3s;
+}
+.about-item:hover { transform: scale(1.02); }
+.about-item img {
+  width: 30%;
+  border-radius: 10px;
+  transition: transform 0.3s;
+}
+.about-item img:hover { transform: rotate(-2deg) scale(1.03); }
+.about-item div { width: 65%; }
+.about-item h3 {
+  color: #4CAF50;
+  font-size: 1.6rem;
+}
+.about-item p { font-size: 1rem; }
+.about-item:nth-child(even) { flex-direction: row-reverse; }
+
+footer {
+  background: #E9F7EC;
+  text-align: center;
+  padding: 1rem;
+  font-size: 1rem;
+}
